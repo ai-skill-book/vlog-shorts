@@ -1,0 +1,402 @@
+{
+ "_": "Presets the skill offers when the user has not said. presets.py lists / previews them; render.py reads voices, check.py reads tones. Voices are our own designs (tone and pace targets from listening to a VLLO-style edit; nobody's voice is cloned).",
+ "voices": {
+  "buddy": {
+   "label": "친구 내레이터 (남)",
+   "desc": "20대 후반 남성, 따뜻하고 살짝 허스키한 중저음, 빠르고 경쾌한 브이로그 내레이션 (기본)",
+   "tones": [
+    "mz",
+    "warm"
+   ],
+   "engine": "qwen3",
+   "name": "buddy",
+   "design": "A Korean man in his late twenties with a low-pitched, warm, slightly husky and slightly nasal baritone voice. He narrates his daily vlog fast and lively, playful, with bouncy intonation on his reactions, casual and friendly like talking to a close friend.",
+   "ref_text": "와, 드디어 왔다! 웨이팅 장난 아니었는데, 이거 하나 먹으려고 버틴 거잖아. 근데 진짜 맛있어.",
+   "design_seed": 4,
+   "ref_f0": 151,
+   "speed": 1.22,
+   "pitch": -2,
+   "default": true
+  },
+  "bestie": {
+   "label": "텐션 여사친 (여)",
+   "desc": "20대 중반 여성, 생기 있는 알토, 빠르고 표정 많은 말투",
+   "tones": [
+    "mz"
+   ],
+   "engine": "qwen3",
+   "name": "bestie",
+   "design": "A Korean woman in her mid twenties with a medium-low, warm and lively alto voice, energetic and expressive, fast casual pace, like a vlogger excitedly talking to her friends. Not high-pitched.",
+   "ref_text": "대박, 여기 분위기 미쳤다! 나 이런 데 완전 좋아하잖아. 일단 사진부터 찍고 시작할게.",
+   "design_seed": 5,
+   "ref_f0": 328,
+   "speed": 1.22,
+   "pitch": 0
+  },
+  "chirp": {
+   "label": "리액션 캐릭터",
+   "desc": "아주 높고 귀여운 캐릭터 목소리 — 펀치라인 한두 번용 (say_voice)",
+   "tones": [
+    "mz",
+    "sitcom"
+   ],
+   "engine": "qwen3",
+   "name": "chirp",
+   "design": "A very cute, high-pitched, bright and slightly nasal cartoon character voice of a young Korean girl, bouncy and playful, sweet short exclamations, like a mascot reacting in a variety show.",
+   "ref_text": "우와, 바삭바삭! 쫄깃쫄깃! 이거 완전 맛있잖아요! 하나 더 주세요!",
+   "design_seed": 1,
+   "ref_f0": 488,
+   "speed": 1.1,
+   "pitch": 3
+  },
+  "cozy": {
+   "label": "다정한 일상 (여)",
+   "desc": "20대 후반 여성, 차분하고 따뜻한, 미소 섞인 대화 톤",
+   "tones": [
+    "warm",
+    "mono"
+   ],
+   "engine": "qwen3",
+   "name": "cozy",
+   "design": "A calm, soft-spoken Korean woman in her late twenties, warm and relaxed, a gentle smile in the voice, natural unhurried conversational pace, cozy and kind.",
+   "ref_text": "오늘은 좀 천천히 걸어 보기로 했어. 햇빛이 좋아서 괜히 기분이 좋더라. 커피도 맛있고.",
+   "design_seed": 1,
+   "ref_f0": 211,
+   "speed": 1.08,
+   "pitch": 0
+  },
+  "critic": {
+   "label": "솔직 리뷰어 (여)",
+   "desc": "30대 초반 여성, 또렷하고 자신감 있는 존댓말 리뷰 톤",
+   "tones": [
+    "review"
+   ],
+   "engine": "qwen3",
+   "name": "critic",
+   "design": "A Korean woman in her early thirties with a calm medium-low alto voice, clear crisp articulate delivery, confident and witty like a popular food reviewer, brisk pace, polite speech.",
+   "ref_text": "결론부터 말씀드릴게요. 가격은 좀 세요. 대신 양이 반칙이에요. 재방문 의사, 있습니다.",
+   "design_seed": 3,
+   "ref_f0": 215,
+   "speed": 1.1,
+   "pitch": 0
+  },
+  "dryman": {
+   "label": "시트콤 해설 (남)",
+   "desc": "40대 남성, 낮고 건조한 다큐 해설 톤, 무표정 개그 타이밍",
+   "tones": [
+    "sitcom"
+   ],
+   "engine": "qwen3",
+   "name": "dryman",
+   "design": "A deep, dry, deadpan Korean male narrator in his forties, documentary style, serious and calm with subtle comic timing, measured pace, low resonant voice.",
+   "ref_text": "계획은 완벽했다. 적어도 그때까지는. 그리고 정확히 삼십 분 뒤, 그는 같은 자리에 서 있었다.",
+   "design_seed": 2,
+   "ref_f0": 131,
+   "speed": 1.0,
+   "pitch": 0
+  },
+  "diary": {
+   "label": "감성 독백 (여)",
+   "desc": "부드럽고 숨결 섞인 조용한 목소리, 느리고 차분한 밤 일기 톤",
+   "tones": [
+    "mono",
+    "warm"
+   ],
+   "engine": "qwen3",
+   "name": "diary",
+   "design": "A soft, slightly breathy young Korean woman speaking quietly and slowly, reflective and intimate like a diary voice-over at night, gentle and tender.",
+   "ref_text": "바람이 조금 차가워졌다. 이런 날은 오래 기억하고 싶어. 다음 계절에도, 여기 다시 올래.",
+   "design_seed": 1,
+   "ref_f0": 216,
+   "speed": 0.92,
+   "pitch": 0
+  },
+  "adam": {
+   "label": "애덤 느낌",
+   "desc": "중저음 남성, 빠르고 경쾌한 브이로그 내레이션 — Supertonic, 빠름(설치 없이 바로)",
+   "engine": "supertonic",
+   "name": "M1",
+   "speed": 1.2,
+   "pitch": -3,
+   "tones": [
+    "mz"
+   ]
+  }
+ },
+ "music": {
+  "funk": {"label": "장난스러운 펑키 팝", "desc": "통통 튀는 베이스, 박수, 휘파람 — 코믹한 요리, 챌린지, 실수담", "bpm": 112, "prompt": "playful funk pop, slap bass, tight dry drums, handclaps, clavinet", "key": "F major", "tune": "Playful upbeat funk pop instrumental: bouncy slap bass, tight dry drums, handclaps, clavinet and short brass stabs, catchy whistled hook, bright and mischievous", "fallback": {"mood": "hype", "bpm": 112}},
+  "swing": {"label": "크리스마스 스윙", "desc": "재즈 피아노, 썰매 방울, 트럼펫 — 크리스마스, 연말, 홈파티", "bpm": 120, "prompt": "christmas swing jazz, walking upright bass, brushed drums, sleigh bells, piano", "key": "C major", "tune": "Cheerful Christmas swing jazz instrumental: walking upright bass, brushed drums, sleigh bells, bright piano, muted trumpet playing a catchy playful melody, warm and cozy, cheeky", "fallback": {"mood": "bright", "bpm": 120}},
+  "folk": {
+   "label": "어쿠스틱 포크",
+   "desc": "핑거피킹 기타, 셰이커 — 따뜻한 일상, 나들이, 카페",
+   "bpm": 90,
+   "prompt": "acoustic guitar fingerpicking, warm cozy folk pop, light percussion, shaker", "key": "G major", "tune": "Warm cozy acoustic folk pop instrumental: fingerpicked guitar, soft shaker, light percussion, glockenspiel, a catchy hummable whistled melody that returns, sunny and tender",
+   "fallback": {
+    "mood": "cozy",
+    "bpm": 90
+   }
+  },
+  "lofi": {
+   "label": "로파이",
+   "desc": "먼지 낀 드럼, 일렉 피아노 — 집콕, 작업, 밤 산책, 요리",
+   "bpm": 80,
+   "prompt": "lo-fi hip hop, dusty laid back drums, mellow electric piano chords, warm bass, vinyl crackle", "key": "D minor", "tune": "Mellow lo-fi hip hop instrumental: dusty laid back drums, warm round bass, electric piano chords, a simple catchy guitar melody that returns, relaxed evening at home",
+   "fallback": {
+    "mood": "cozy",
+    "bpm": 80
+   }
+  },
+  "bossa": {
+   "label": "보사노바 카페",
+   "desc": "나일론 기타, 브러시 드럼 — 브런치, 디저트, 카페 투어",
+   "bpm": 100,
+   "prompt": "bossa nova, nylon string guitar, soft brushed drums, upright bass, relaxed cafe jazz", "key": "A minor", "tune": "Relaxed bossa nova cafe instrumental: nylon guitar, soft brushed drums, upright bass, a catchy flute melody that returns, bright afternoon",
+   "fallback": {
+    "mood": "dreamy",
+    "bpm": 100
+   }
+  },
+  "pop": {
+   "label": "업비트 팝",
+   "desc": "박수, 펀치 있는 드럼 — 팝업, 쇼핑, 언박싱, 챌린지",
+   "bpm": 118,
+   "prompt": "upbeat bright pop, handclaps, punchy drums, catchy synth plucks, bouncy bass", "key": "C major", "tune": "Upbeat bright pop instrumental: punchy drums, handclaps, bouncy bass, synth plucks, a catchy synth lead melody that returns, excited and shiny",
+   "fallback": {
+    "mood": "bright",
+    "bpm": 118
+   }
+  },
+  "citypop": {
+   "label": "시티팝",
+   "desc": "펑키 베이스, 일렉 피아노 — 야경, 드라이브, 여행, 쇼핑몰",
+   "bpm": 108,
+   "prompt": "80s city pop, funky slap bass, electric piano, groovy drums, glossy synth pads", "key": "E minor", "tune": "80s city pop instrumental: funky slap bass, electric piano, groovy drums, glossy pads, a catchy saxophone melody that returns, night drive",
+   "fallback": {
+    "mood": "hype",
+    "bpm": 108
+   }
+  },
+  "piano": {
+   "label": "잔잔한 피아노",
+   "desc": "솔로 피아노, 부드러운 패드 — 감성, 여행 마무리, 회고",
+   "bpm": 72,
+   "prompt": "calm gentle solo piano, warm soft ambient pad, slow and tender", "key": "F major", "tune": "Calm tender piano instrumental: solo piano with a memorable simple melody that returns, warm soft strings, slow and reflective",
+   "fallback": {
+    "mood": "dreamy",
+    "bpm": 72
+   }
+  }
+ },
+ "tones": {
+  "mz": {
+   "label": "MZ 텐션",
+   "default": true,
+   "slang": [
+    2,
+    4
+   ],
+   "polite": false,
+   "desc": "반말, 리액션·속마음·반전·과장. 유행어 2–4개. 말끝이 살아 있다",
+   "examples": [
+    "웨이팅 40분? 오히려 좋아",
+    "한 입 먹자마자 텐션 폭발",
+    "이 조합 누가 만들었냐 진짜"
+   ]
+  },
+  "warm": {
+   "label": "다정한 일상",
+   "slang": [
+    0,
+    1
+   ],
+   "polite": false,
+   "desc": "다정한 반말, 작은 감정과 디테일. 과장 없이 포근하게",
+   "examples": [
+    "오늘은 좀 천천히 가기로 했어",
+    "이 빛이 좋아서 한참 서 있었어",
+    "별거 아닌데 괜히 기분 좋더라"
+   ]
+  },
+  "review": {
+   "label": "솔직 리뷰어",
+   "slang": [
+    0,
+    2
+   ],
+   "polite": true,
+   "desc": "존댓말, 판정 → 이유. 가격·양·맛을 숫자로, 아쉬운 점도 한 줄",
+   "examples": [
+    "결론부터, 재방문 의사 있어요",
+    "가격은 좀 세요. 대신 양이 반칙이에요",
+    "단점은 하나, 웨이팅이 길어요"
+   ]
+  },
+  "course": {
+   "label": "맛집 기록",
+   "slang": [0, 1],
+   "polite": true,
+   "desc": "밝은 존댓말. 나온 순서대로 이름 하나, 맛 한 줄, 가끔 혼잣말",
+   "examples": [
+    "첫 접시는 호박 수프예요",
+    "따뜻해서 속이 먼저 풀렸어요",
+    "사진 찍다가 식힐 뻔했어요"
+   ]
+  },
+  "sitcom": {
+   "label": "시트콤 내레이션",
+   "slang": [
+    0,
+    2
+   ],
+   "polite": false,
+   "desc": "3인칭 해설자처럼 담담하게, 아이러니와 복선. 화면과 말이 살짝 어긋나야 웃기다",
+   "examples": [
+    "그때까지만 해도 그는 몰랐다",
+    "계획은 완벽했다. 계획만",
+    "그리고 세 시간 뒤, 같은 자리"
+   ]
+  },
+  "mono": {
+   "label": "감성 독백",
+   "slang": [
+    0,
+    0
+   ],
+   "polite": false,
+   "desc": "짧고 느리게, 여백. 감각(빛·소리·온도)과 마음 한 줄. 유행어 없음",
+   "examples": [
+    "바람이 조금 차가워졌다",
+    "이런 날은 오래 기억하고 싶어",
+    "다음 계절에도 여기 올래"
+   ]
+  }
+ },
+ "slang": {
+  "_": "Counted by check.py (tone). fresh = in use now; stale = sounds dated, warn; banned = demeaning, fail. Refresh 'fresh' when the owner calls one dated.",
+  "fresh": [
+   "미쳤다",
+   "미쳤어",
+   "미쳤네",
+   "미친",
+   "레전드",
+   "찐",
+   "킹받",
+   "킹정",
+   "갓생",
+   "오히려 좋아",
+   "럭키비키",
+   "맛도리",
+   "느좋",
+   "추구미",
+   "도파민",
+   "텐션",
+   "가보자고",
+   "폼 미쳤",
+   "그 잡채",
+   "저세상",
+   "존맛",
+   "개맛있",
+   "꿀조합",
+   "득템",
+   "오픈런",
+   "인생샷",
+   "국룰",
+   "아보하",
+   "스불재",
+   "극락",
+   "알잘딱깔센",
+   "이거지",
+   "반칙",
+   "치트키",
+   "플렉스",
+   "실화",
+   "ㄹㅇ",
+   "레게노",
+   "완내스",
+   "킹갓"
+  ],
+  "stale": [
+   "존맛탱",
+   "JMT",
+   "꿀잼",
+   "핵인싸",
+   "인싸",
+   "갑분싸",
+   "띵작",
+   "실화냐",
+   "레알",
+   "짱짱맨",
+   "안습",
+   "지못미",
+   "뭥미",
+   "오지다",
+   "오지고",
+   "지린다",
+   "지리고",
+   "쩐다",
+   "쩔어",
+   "중꺾마",
+   "갬성",
+   "소확행",
+   "열일",
+   "넘사벽",
+   "버카충"
+  ],
+  "banned": [
+   "급식충",
+   "맘충",
+   "틀딱",
+   "한남",
+   "김치녀",
+   "된장녀",
+   "잼민이",
+   "설명충",
+   "진지충",
+   "개저씨",
+   "병신",
+   "애자",
+   "장애인 같",
+   "벙어리",
+   "절름발이"
+  ]
+ },
+ "frames": {
+    "line-white": {"label": "흰 선", "kind": "line", "color": "#ffffff"},
+    "check-pink": {"label": "분홍 체크", "kind": "check", "color": "#f58fc4"},
+    "check-sky": {"label": "하늘 체크", "kind": "check", "color": "#8fd3ea"},
+    "check-red": {"label": "빨강 체크", "kind": "check", "color": "#d9434f"},
+    "dots-pink": {"label": "분홍 물방울", "kind": "dots", "color": "#f9a8d0"},
+    "dots-mint": {"label": "민트 물방울", "kind": "dots", "color": "#8fdcc0"},
+    "round-cream": {"label": "크림 테두리", "kind": "round", "color": "#fff6e6"},
+    "night": {"label": "검은 필름", "kind": "night", "color": "#0c0a0c"}
+  },
+  "sets": {
+    "menu": {"label": "맛집 코스 기록", "desc": "하늘색 띠 자막, 번호 이름표, 가게 간판 같은 제목", "set": {"style": "bar", "font": "slim", "title_style": "menu", "title_font": "thin", "accent": "#c8f1f8", "label": "#c8f1f8", "sub_color": "#4a2c2a", "frame": "", "cap_y": 0.72}, "goes_with": {"tone": "course", "voice": "bestie", "music": "bossa", "filter": "food"}},
+    "pinkmenu": {"label": "핑크 이름표", "desc": "분홍 띠와 진분홍 메뉴 이름: 디저트, 기념일", "set": {"style": "bar", "font": "slim", "title_style": "menu", "title_font": "thin", "accent": "#f9a8d0", "label": "#f58fc4", "sub_color": "#ff2d8e", "frame": "", "cap_y": 0.72}, "goes_with": {"tone": "course", "voice": "bestie", "music": "citypop", "filter": "food"}},
+    "doodle": {"label": "사진 위 낙서", "desc": "사진에 펜으로 바로 쓴 색 손글씨: 혼잣말, 집밥", "set": {"style": "pen", "font": "nanumpen", "title_style": "pop", "title_font": "nanumpen", "accent": "#ff4fc3", "label": "#ffffff", "frame": "", "cap_y": 0.7}, "goes_with": {"tone": "warm", "voice": "cozy", "music": "folk", "filter": "fresh"}},
+    "mint": {"label": "민트 손글씨", "desc": "동글동글한 민트색 글씨: 집에서 만든 것, 귀여운 것", "set": {"style": "pen", "font": "gamja", "title_style": "pop", "title_font": "gamja", "accent": "#5ff0c0", "label": "#5ff0c0", "frame": "", "cap_y": 0.7}, "goes_with": {"tone": "warm", "voice": "cozy", "music": "lofi", "filter": "fresh"}},
+    "variety": {"label": "예능 자막", "desc": "굵고 노란 강조: 웃긴 영상, 실수담", "set": {"style": "pop", "font": "pretendard", "title_style": "pop", "title_font": "pretendard", "accent": "#ffd640", "label": "#ffd640", "frame": "", "cap_y": 0.69}, "goes_with": {"tone": "mz", "voice": "bestie", "music": "funk", "filter": "food"}},
+    "party": {"label": "분홍 체크", "desc": "첫 장면에 분홍 체크 테두리, 동글동글한 글씨: 생일, 모임, 베이킹", "set": {"style": "pop", "font": "jua", "title_style": "pop", "title_font": "jua", "accent": "#f9a8d0", "label": "#f9a8d0", "frame": "check-pink", "cap_y": 0.7}, "goes_with": {"tone": "warm", "voice": "bestie", "music": "citypop", "filter": "bright"}},
+    "night": {"label": "밤 필름", "desc": "첫 장면에 둥근 검은 테두리, 얇은 글씨: 야경, 술 한잔", "set": {"style": "clean", "font": "slim", "title_style": "menu", "title_font": "thin", "accent": "#ffc94d", "label": "#ffc94d", "sub_color": "#1c181c", "frame": "night", "cap_y": 0.72}, "goes_with": {"tone": "mono", "voice": "diary", "music": "lofi", "filter": "film"}},
+    "diary": {"label": "조용한 일기", "desc": "명조와 가는 밑줄: 여행, 산책", "set": {"style": "clean", "font": "gowunbatang", "title_style": "menu", "title_font": "gowunbatang", "accent": "#f3e3c3", "label": "#f3e3c3", "sub_color": "#5a4a3a", "frame": "line-white", "cap_y": 0.7}, "goes_with": {"tone": "mono", "voice": "diary", "music": "piano", "filter": "film"}}
+  },
+ "_ref_f0": "ref_f0: median pitch (pYIN, Hz) of the designed reference take as made here — tts.py warns when a fresh take on another machine is more than 8% off (voice_design.py writes it).",
+  "fonts": {
+    "pretendard": {"label": "프리텐다드", "desc": "깔끔한 고딕: 어디에나 (기본)", "default": true, "css": "Pretendard"},
+    "slim": {"label": "슬림 고딕", "desc": "좁고 길쭉함: 띠 자막, 메뉴 이름", "css": "Gothic A1", "weight": 500, "squeeze": 0.74, "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlCmOQKSA.ttf"},
+    "thin": {"label": "가는 고딕", "desc": "가늘고 길쭉함: 가게 이름 제목", "css": "Gothic A1", "weight": 300, "squeeze": 0.66, "url": "https://fonts.gstatic.com/s/gothica1/v18/CSR44z5ZnPydRjlCCwlCwOUKSA.ttf"},
+    "jua": {"label": "주아", "desc": "둥글고 통통함: 귀여운 일상, 먹방", "css": "Jua", "scale": 1.07, "url": "https://fonts.gstatic.com/s/jua/v18/co3KmW9ljjAjcw.ttf"},
+    "dohyeon": {"label": "도현", "desc": "네모나고 단단함: 정보, 예능 자막", "css": "Do Hyeon", "scale": 1.15, "url": "https://fonts.gstatic.com/s/dohyeon/v21/TwMN-I8CRRU2zM86HFE3.ttf"},
+    "blackhan": {"label": "검은고딕", "desc": "아주 두꺼움: 강한 한마디, 제목", "css": "Black Han Sans", "scale": 1.1, "url": "https://fonts.gstatic.com/s/blackhansans/v24/ea8Aad44WunzF9a-dL6toA8r8nqV.ttf"},
+    "gaegu": {"label": "개구", "desc": "또박또박 쓴 손글씨: 일기, 집 이야기", "css": "Gaegu", "weight": 700, "scale": 1.3, "line": 1.18, "url": "https://fonts.gstatic.com/s/gaegu/v23/TuGSUVB6Up9NU573jvw7.ttf"},
+    "gamja": {"label": "감자꽃", "desc": "동글동글한 손글씨: 아이, 요리", "css": "Gamja Flower", "scale": 1.35, "line": 1.2, "url": "https://fonts.gstatic.com/s/gamjaflower/v26/6NUR8FiKJg-Pa0rM6uN40Z4kyQ.ttf"},
+    "himelody": {"label": "하이멜로디", "desc": "가볍게 쓴 손글씨: 편지, 감성", "css": "Hi Melody", "scale": 1.35, "line": 1.16, "url": "https://fonts.gstatic.com/s/himelody/v19/46ktlbP8Vnz0pJcqCTbEfw.ttf"},
+    "nanumpen": {"label": "나눔손글씨 펜", "desc": "펜으로 쓴 글씨: 메모, 속마음", "css": "Nanum Pen Script", "scale": 1.32, "line": 1.14, "url": "https://fonts.gstatic.com/s/nanumpenscript/v25/daaDSSYiLGqEal3MvdA_FOL_3FkN2z4.ttf"},
+    "dongle": {"label": "동글", "desc": "길쭉하고 말랑함: 포근한 브이로그", "css": "Dongle", "weight": 700, "scale": 1.61, "line": 1.22, "url": "https://fonts.gstatic.com/s/dongle/v16/sJoG3Ltdjt6VPkqeActrYg.ttf"},
+    "cute": {"label": "큐트", "desc": "납작하고 장난스러움: 개그, 놀림", "css": "Cute Font", "scale": 1.55, "line": 1.2, "url": "https://fonts.gstatic.com/s/cutefont/v28/Noaw6Uny2oWPbSHMrY6vmA.ttf"},
+    "singleday": {"label": "싱글데이", "desc": "삐뚤빼뚤 귀여움: 혼잣말", "css": "Single Day", "scale": 1.19, "line": 1.08, "url": "https://fonts.gstatic.com/s/singleday/v20/LYjHdGDjlEgoAcF95EI5jVo.ttf"},
+    "yeonsung": {"label": "연성", "desc": "붓 느낌의 옛 간판: 복고, 시장, 맛집", "css": "Yeon Sung", "scale": 1.09, "url": "https://fonts.gstatic.com/s/yeonsung/v22/QldMNTpbohAGtsJvUn6xSQ.ttf"},
+    "gowunbatang": {"label": "고운바탕", "desc": "단정한 명조: 감성 독백, 여행", "css": "Gowun Batang", "weight": 700, "scale": 0.96, "url": "https://fonts.gstatic.com/s/gowunbatang/v12/ijwNs5nhRMIjYsdSgcMa3wRZ4J7awg.ttf"},
+    "dokdo": {"label": "동해독도", "desc": "거친 붓글씨: 비장한 개그", "css": "East Sea Dokdo", "scale": 1.55, "line": 1.14, "url": "https://fonts.gstatic.com/s/eastseadokdo/v26/xfuo0Wn2V2_KanASqXSZp22m05_a.ttf"}
+  }
+}

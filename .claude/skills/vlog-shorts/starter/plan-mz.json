@@ -1,0 +1,27 @@
+{
+  "topic": "퇴근길에 카페 들르기 (MZ 텐션, 루프)", "tone": "mz",
+  "style": "pop", "accent": "#ffd640", "filter": "bright",
+  "voice": {"engine": "supertonic", "name": "adam"},
+  "music": {"engine": "procedural", "mood": "bright", "bpm": 104, "seed": 5},
+  "loop": true, "cap_y": 0.66,
+  "gauge": {"label": "퇴근 HP"},
+  "retention": {"hook": "conflict", "hook_shots": 2, "question": "집에 간다던 사람이 왜 카페에?", "turns": [3, 5], "payoff": 6,
+                "runner": "HP 3 → 1 → 60 → 999", "rewatch": ["첫 줄이 마지막 질문의 대답이다"], "loop": "내일은 바로 집에 갈 거지? → 응, 오늘은 진짜 집에 바로 간다"},
+  "shots": [
+    {"src": "footage/street.mp4", "in": 2.4, "zoom": [1.05, 1.1], "say": "응. 진짜 집에 바로 간다.", "tail": 0.1,
+     "caps": [{"text": "\"응. 진짜\"", "at": 0}, {"text": "[집에 바로] 간다", "at": 0.7}], "punch": [{"at": 0.7, "zoom": 1.2}]},
+    {"src": "footage/latte.mp4", "in": 3.0, "zoom": [1.4, 1.2], "focus": [0.5, 0.47], "transition": "flash",
+     "say": "…라고 한 사람의 저녁.", "cap": "…라고 한 사람의\n[저녁]", "sfx": [{"kind": "ding", "at": 0.05}]},
+    {"src": "footage/street.mp4", "in": 0.0, "transition": "whip", "gauge": 3, "gauge_at": 0,
+     "say": "삼십 분 전. 의지 확실했지.", "cap": "30분 전\n[의지] 확실했지", "sfx": [{"kind": "alarm", "at": 0.3}]},
+    {"src": "footage/sign.mp4", "in": 0.3, "focus": [0.5, 0.38], "music": 0, "say_at": 0.5, "gauge": 1, "gauge_at": 0.5,
+     "say": "근데 간판이… 켜져 있네?", "freeze": {"at": 0.5}, "punch": [{"at": 0.5, "zoom": 1.5, "shake": 0.8}],
+     "caps": [{"text": "근데", "at": 0}, {"text": "간판이…\n[켜져 있네?]", "at": 0.5}], "sfx": [{"kind": "thud", "at": 0.5}]},
+    {"src": "footage/latte.mp4", "in": 0.6, "out": 3.0, "speech": true, "zoom": [1.05, 1.12], "gauge": 60, "gauge_at": 0.4, "transition": "zoom",
+     "cap": "\"와, [하트] 진짜 귀엽다!\"", "sfx": [{"kind": "charge", "at": 0.4}]},
+    {"src": "footage/cake.jpg", "kind": "photo", "zoom": [1.05, 1.25], "focus": [0.5, 0.52], "transition": "flash", "gauge": 999,
+     "say": "케이크까지? 이거지. 텐션 복구.", "voice_fx": {"kind": "echo", "at": 1.1, "amount": 0.8}, "caps": [{"text": "케이크까지?", "at": 0.07}, {"text": "[텐션 복구]", "at": 1.1}], "sfx": [{"kind": "tada", "at": 0}],
+     "stickers": [{"kind": "heart", "x": 0.8, "y": 0.3, "at": 1.1, "size": 170, "color": "#ff7a9a"}]},
+    {"src": "footage/street.mp4", "in": 0, "join": true, "gauge": null, "tail": 0.05, "say": "내일은 바로 집에 갈 거지?", "cap": "내일은 [바로 집에]\n갈 거지?"}
+  ]
+}
